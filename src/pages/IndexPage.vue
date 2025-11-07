@@ -10,11 +10,12 @@ import { onMounted } from 'vue';
 
 const { openDialog, closeLastDialog } = useDialogStore();
 
-const firstexperiment = () => openDialog('ExampleDialog', { header: 'Hello' });
-const secondexperiment = () => openDialog('ExampleDialog', { header: 'timeout example header', text: 'timeout example text' });
+const firstexperiment = () => openDialog('ExampleDialog', { header: '"Default dialog"' });
+const secondexperiment = () => openDialog('ExampleDialog', { header: 'Timeout example header', text: 'Timeout example text' });
 onMounted(() => setTimeout(() => {
   closeLastDialog();
   secondexperiment();
+
   console.log('second dialog opened')
 }, 5000));
 
