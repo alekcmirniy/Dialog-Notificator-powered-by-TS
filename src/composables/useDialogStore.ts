@@ -1,10 +1,9 @@
-import DialogController from "src/components/DialogController.vue";
-import { Component, ComponentInstance, markRaw, Raw, reactive, readonly, toRefs } from "vue"
+import { ComponentInstance, ExtractPropTypes, markRaw, reactive, readonly, toRefs } from "vue"
 import allowedDialogComponents from "src/utils/allowedDialogComponents";
-export interface Dialog <T extends keyof typeof allowedDialogComponents = keyof typeof allowedDialogComponents>{
+interface Dialog <T extends keyof typeof allowedDialogComponents = keyof typeof allowedDialogComponents>{
     id: number,
     component:  (typeof allowedDialogComponents)[keyof typeof allowedDialogComponents]
-    props?: ComponentInstance<(typeof allowedDialogComponents)[T]>['$props']
+    props?: ExtractPropTypes<(typeof allowedDialogComponents)[T]>
 }
 
 const state = reactive({

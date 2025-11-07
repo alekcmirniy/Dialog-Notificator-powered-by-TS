@@ -8,8 +8,8 @@
 <script lang="ts" setup>
 
 defineProps<{
-    header?: string,
-    text: string
+    header: string,
+    text?: string
 }>();
 
 </script>

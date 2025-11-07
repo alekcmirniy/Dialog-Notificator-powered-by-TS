@@ -10,7 +10,6 @@
 import { useDialogStore } from 'src/composables/useDialogStore';
 import Dialog from './Dialog.vue';
 import { computed } from 'vue';
-import ExampleDialog from './ExampleDialog.vue';
 
 const { dialogs, closeLastDialog } = useDialogStore();
 

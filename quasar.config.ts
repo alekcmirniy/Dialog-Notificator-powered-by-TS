@@ -45,8 +45,8 @@ export default defineConfig((ctx) => {
 
       typescript: {
         strict: true,
-        vueShim: true
-        // extendTsConfig (tsConfig) {}
+        vueShim: true,
+        extendTsConfig (tsConfig) {return {tsConfig}}
       },
 
       vueRouterMode: 'hash', // available values: 'hash', 'history'
